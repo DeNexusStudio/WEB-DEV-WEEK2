@@ -1,0 +1,4 @@
+CREATE DATABASE salesDB;
+CREATE DATABASE customer_support;
+CREATE DATABASE customer_Data;
+DROP DATABASE Demo;
